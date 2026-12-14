@@ -107,6 +107,7 @@ function head(title, desc, canonical, jsonld) {
 <script type="application/ld+json">
 ${JSON.stringify(jsonld, null, 2)}
 </script>
+<script src="/analytics.js?v=20261214" defer></script>
 </head>`;
 }
 

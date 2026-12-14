@@ -148,6 +148,7 @@ ${og}
 <link rel="stylesheet" href="/tm-guide.css?v=${CSSVER}">
 
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
+<script src="/analytics.js?v=20261214" defer></script>
 </head>`;
 }
 

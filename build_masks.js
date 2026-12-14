@@ -238,6 +238,7 @@ ${pageCss}
 </style>
 
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
+<script src="/analytics.js?v=20261214" defer></script>
 </head>
 <body>
 <header class="tmg-header">
