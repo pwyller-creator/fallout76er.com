@@ -5,12 +5,23 @@
   <link href="https://fallout76er.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://fallout76er.com/" rel="alternate" type="text/html"/>
   <id>https://fallout76er.com/</id>
-  <updated>2026-10-04T12:00:00Z</updated>
+  <updated>2026-12-26T12:00:00Z</updated>
   <icon>https://fallout76er.com/favicon-96x96.png</icon>
   <author>
     <name>Fallout76er</name>
     <uri>https://fallout76er.com/</uri>
   </author>
+  <entry>
+    <title>The Last Brain in a Jar Found!</title>
+    <link href="https://fallout76er.com/#photo=TheLastBrainInAJarFound.webp" rel="alternate" type="text/html"/>
+    <link href="https://fallout76er.com/TheLastBrainInAJarFound.webp" rel="enclosure" type="image/webp" length="211116"/>
+    <media:content url="https://fallout76er.com/TheLastBrainInAJarFound.webp" type="image/webp" medium="image"/>
+    <id>https://fallout76er.com/#photo=TheLastBrainInAJarFound.webp</id>
+    <published>2026-12-26T12:00:00Z</published>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <category term="Item"/>
+    <content type="html">&lt;img src="https://fallout76er.com/TheLastBrainInAJarFound.webp" alt="The Last Brain in a Jar Found!"/&gt;&lt;p&gt;I don't know who started leaving brains in jars all over Skyline Valley, but I can tell you there are 150 of them, because I've now picked up every damned one. It started innocently enough. I pocketed a single jar, my Pip-Boy caught some kind of signal, and I followed it to the Brown House at Rapidan Camp and an armed ghoul named Dr. Marcs. The good doctor said she only needed sixty—a sensible, doable sixty. Never one to pass up rare kit, I was on the hunt. For the record, the jars beep, and they glow green after dark, so the job is mostly wandering around at night listening for annoying 'brainwaves'. A lot of searching and poking got me to 147, and then the hunting turned into desperately recovering old ground. So I dug out a map and marked an X on every spot I knew I'd found one, which mostly taught me I may have affected my short-term memory with all the chems I taken. One fellow wanderer insisted I'd missed a jar at the Big Meadows Gas Well. I hadn't. Finally, number 148 turned up at Makeout Point, and I doubt that's the first time somebody got lucky up there. Number 149 was hanging around it's old, staked-out corpse of a home southeast of Grindstone Arch. That extraction looked like it had been uncomfortable in the extreme. That left one. After checking and rechecking the map, I found it way down south in the middle of nowhere, a wee green glow sitting on top of some old TNT Dome doors. You'll have to squint at my photo. I took this from a ways off, because I got excited, and I half expected it to vanish if I blinked too much. After all the boot leather I burned looking for a keycard to get inside other TNT Domes, naturally the prize was sitting on top of one. So that's 150 brains in jars, friends. 151 if you count mine, but most folks don't.&lt;/p&gt;&lt;p&gt;&lt;em&gt;SKYLINE VALLEY · Threat: NONE · Field date 12.26.2102&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Cranberry Bog Map 03 — The Dead Oak Stash</title>
     <link href="https://fallout76er.com/maps/cranberry-bog-treasure-map-03.html" rel="alternate" type="text/html"/>
@@ -305,16 +316,5 @@
     <updated>2026-06-05T12:00:00Z</updated>
     <category term="Treasure Map Guide"/>
     <content type="html">&lt;p&gt;To get to the first treasure map of the Ash Heap region, I fast travelled from my camp to the exterior of The Rusty Pick. Again, never undervalue saving a few caps — you'll regret not having those caps when you find a camp vendor with the Machete Sacrificial Blade plan going for 15,000 caps, and you just popped needed caps on a lazy fast travel!&lt;/p&gt;&lt;p&gt;Once you hit the Pick, fast travel to the AMS Testing Site located almost straight south of Murmrgh's place. You'll have to forgive my video directions — I was on the tail end of a Vintage Nukashine bar crawl when I filmed it. In any case, from the AMS Testing fast travel arrival point, head to the big yellow crane, spin in a slow circle, and you should see a culvert blocked by a rebar barrier. The treasure mound is right next to the left concrete embankment — about half way up the incline. It is hard to see, but you'll trip over it eventually. On my trip I got a bonus wendigo — maybe you'll get two!&lt;/p&gt;&lt;p&gt;&lt;em&gt;Region: Ash Heap · Map: 01 · Status: Documented · Threat: High&lt;/em&gt; — &lt;a href="https://fallout76er.com/maps/ash-heap-treasure-map-01.html"&gt;video walkthrough on the guide page&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>The ICE Detention Camp</title>
-    <link href="https://fallout76er.com/#photo=ICE%20Detention%20Camp.webp" rel="alternate" type="text/html"/>
-    <link href="https://fallout76er.com/ICE Detention Camp.webp" rel="enclosure" type="image/webp" length="103560"/>
-    <media:content url="https://fallout76er.com/ICE Detention Camp.webp" type="image/webp" medium="image"/>
-    <id>https://fallout76er.com/#photo=ICE%20Detention%20Camp.webp</id>
-    <published>2026-06-04T12:00:00Z</published>
-    <updated>2026-06-04T12:00:00Z</updated>
-    <category term="Location"/>
-    <content type="html">&lt;img src="https://fallout76er.com/ICE Detention Camp.webp" alt="The ICE Detention Camp"/&gt;&lt;p&gt;The sign says ICE Detention Center, which I initially took as a threat assessment rather than a name. Repurposed from what appears to have been an Ohio police department building — the ghost of the original lettering is still legible beneath the new branding — this Raider outpost sits in the Toxic Valley with a Bounty Board out front and all the charm of a federal processing facility. Apparently someone decided that after the bombs, the most important institution worth preserving was bureaucratic detention. I respect the commitment to the bit. The deportation program seems to be running at full capacity: they have been aggressively relocating Deathclaws to the afterlife and processing Scorchbeasts for permanent removal from Appalachian airspace, one bullet at a time. Paperwork is minimal. Appeals are not accepted.&lt;/p&gt;&lt;p&gt;&lt;em&gt;TOXIC VALLEY · Threat: HIGH · Field date 06.04.2102&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
