@@ -149,11 +149,11 @@
   # Turn off browser features the site never uses
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 
-  # Content-Security-Policy, REPORT-ONLY for now: it logs violations to the
-  # browser console without blocking anything. Switch the header name to
-  # Content-Security-Policy once the console is clean. (Inline scripts/styles
-  # are used throughout, hence unsafe-inline.)
-  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google.com https://www.googletagmanager.com https://*.google-analytics.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+  # Content-Security-Policy, ENFORCING (switched from report-only 2026-12-27
+  # after a clean run over the main pages). New third-party hosts must be added
+  # to the matching directive or the browser will block them. (Inline
+  # scripts/styles are used throughout, hence unsafe-inline.)
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google.com https://www.googletagmanager.com https://*.google-analytics.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 </IfModule>
 
 # ── ETags ────────────────────────────────────────────────────
