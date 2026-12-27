@@ -4,12 +4,26 @@
 # ============================================================
 
 # ── HTTPS Redirect ───────────────────────────────────────────
-# Force all HTTP traffic to HTTPS.
+# Force all HTTP traffic to HTTPS, and send www to the bare domain so the
+# site has one canonical host.
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.fallout76er\.com$ [NC]
+  RewriteRule ^(.*)$ https://fallout76er.com/$1 [L,R=301]
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# ── Block sensitive files ────────────────────────────────────
+# Dotfiles (except /.well-known/) and file types that should never be served.
+<IfModule mod_authz_core.c>
+  <FilesMatch "^\.(?!well-known)">
+    Require all denied
+  </FilesMatch>
+  <FilesMatch "\.(bak|old|orig|swp|sql|log|ini|env|ps1|sh|py|md)$">
+    Require all denied
+  </FilesMatch>
 </IfModule>
 
 # ── Browser Caching ──────────────────────────────────────────
@@ -129,11 +143,17 @@
   # Force HTTPS for 1 year once visited over HTTPS
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
 
-  # Basic XSS protection for older browsers
-  Header always set X-XSS-Protection "1; mode=block"
-
   # Control referrer information sent to external sites
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # Turn off browser features the site never uses
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+  # Content-Security-Policy, REPORT-ONLY for now: it logs violations to the
+  # browser console without blocking anything. Switch the header name to
+  # Content-Security-Policy once the console is clean. (Inline scripts/styles
+  # are used throughout, hence unsafe-inline.)
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google.com https://www.googletagmanager.com https://*.google-analytics.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 </IfModule>
 
 # ── ETags ────────────────────────────────────────────────────
