@@ -5,12 +5,23 @@
   <link href="https://fallout76er.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://fallout76er.com/" rel="alternate" type="text/html"/>
   <id>https://fallout76er.com/</id>
-  <updated>2026-12-26T12:00:00Z</updated>
+  <updated>2026-12-28T12:00:00Z</updated>
   <icon>https://fallout76er.com/favicon-96x96.png</icon>
   <author>
     <name>Fallout76er</name>
     <uri>https://fallout76er.com/</uri>
   </author>
+  <entry>
+    <title>Six Hundred and Counting</title>
+    <link href="https://fallout76er.com/#photo=Level600.webp" rel="alternate" type="text/html"/>
+    <link href="https://fallout76er.com/Level600.webp" rel="enclosure" type="image/webp" length="281900"/>
+    <media:content url="https://fallout76er.com/Level600.webp" type="image/webp" medium="image"/>
+    <id>https://fallout76er.com/#photo=Level600.webp</id>
+    <published>2026-12-28T12:00:00Z</published>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <category term="Player"/>
+    <content type="html">&lt;img src="https://fallout76er.com/Level600.webp" alt="Six Hundred and Counting"/&gt;&lt;p&gt;Level 600. This time I was paying attention, which is more than I can say for level 500, an anniversary I sailed past without so much as a "Damn! I'm old" shout-out. Forty-five levels ago I was feeling clever about a five-by-five Archive entry; now the number is just round, and round numbers deserve a moment even from a humble and refined old wastelander like me. The antlers are still on, the respirator is still doing its best, and the trench coat is still holding on to its Appalachian grime. The sarcasm is still oozing from my pores. Six hundred levels of grinding plans, scrap, and caps, and I'm making runs through Morgantown Airport, Wavy Willard's, and Helvetia. So, if you see me, catch my attention and we'll do some tradin' and lyin' about how many times we've hit The Pipe!&lt;/p&gt;&lt;p&gt;&lt;em&gt;APPALACHIA · Threat: NONE · Field date 12.28.2102&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>The Last Brain in a Jar Found!</title>
     <link href="https://fallout76er.com/#photo=TheLastBrainInAJarFound.webp" rel="alternate" type="text/html"/>
@@ -307,14 +318,5 @@
     <updated>2026-06-05T12:00:00Z</updated>
     <category term="Location"/>
     <content type="html">&lt;img src="https://fallout76er.com/StarlightDriveIn.webp" alt="Honk, Honk, Stab, Stab at the Drive-in"/&gt;&lt;p&gt;Working on a daily challenge, I fast-traveled to the Starlight Drive-in workshop location straight east of Highway Town in the Burning Springs region. I took this photo to satisfy said challenge and because the marquee was highly reminiscent of my childhood experiences at the local car cinema—B-movies, bad speakers, poor visibility, and randy teens. While I never ran across Honk, Honk, Stab, Stab as a pre-teen, I did see Tales from the Crypt at the Davis Drive-in at that age... which actually explains a lot about me.&lt;/p&gt;&lt;p&gt;&lt;em&gt;BURNING SPRINGS · Threat: MEDIUM · Field date 06.05.2102&lt;/em&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ash Heap Map 01 — The AMS Culvert Cache</title>
-    <link href="https://fallout76er.com/maps/ash-heap-treasure-map-01.html" rel="alternate" type="text/html"/>
-    <id>https://fallout76er.com/maps/ash-heap-treasure-map-01.html</id>
-    <published>2026-06-05T12:00:00Z</published>
-    <updated>2026-06-05T12:00:00Z</updated>
-    <category term="Treasure Map Guide"/>
-    <content type="html">&lt;p&gt;To get to the first treasure map of the Ash Heap region, I fast travelled from my camp to the exterior of The Rusty Pick. Again, never undervalue saving a few caps — you'll regret not having those caps when you find a camp vendor with the Machete Sacrificial Blade plan going for 15,000 caps, and you just popped needed caps on a lazy fast travel!&lt;/p&gt;&lt;p&gt;Once you hit the Pick, fast travel to the AMS Testing Site located almost straight south of Murmrgh's place. You'll have to forgive my video directions — I was on the tail end of a Vintage Nukashine bar crawl when I filmed it. In any case, from the AMS Testing fast travel arrival point, head to the big yellow crane, spin in a slow circle, and you should see a culvert blocked by a rebar barrier. The treasure mound is right next to the left concrete embankment — about half way up the incline. It is hard to see, but you'll trip over it eventually. On my trip I got a bonus wendigo — maybe you'll get two!&lt;/p&gt;&lt;p&gt;&lt;em&gt;Region: Ash Heap · Map: 01 · Status: Documented · Threat: High&lt;/em&gt; — &lt;a href="https://fallout76er.com/maps/ash-heap-treasure-map-01.html"&gt;video walkthrough on the guide page&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
