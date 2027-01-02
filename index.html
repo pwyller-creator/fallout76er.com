@@ -394,6 +394,25 @@
     z-index: 2;
   }
 
+  .month-tab-year {
+    position: absolute;
+    top: -6px;
+    right: 1px;
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #c4a882;
+    background: #2a1f14;
+    padding: 1px 4px;
+    border-radius: 3px;
+    border: 1px solid rgba(196,168,130,0.35);
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    transform: rotate(-8deg);
+    z-index: 4;
+    pointer-events: none;
+  }
+
   .month-tab img {
     width: 100%;
     height: 100%;
@@ -633,6 +652,7 @@
   .threat-MEDIUM  { color: #997700; }
   .threat-LOW     { color: #4a7a00; }
   .threat-NONE    { color: #1a7a1a; }
+  .threat-VISUAL  { color: #8855aa; }
 
   @media (max-width: 768px) {
     /* Header */
@@ -2359,7 +2379,7 @@
         <pre id="ev-term-out"></pre>
         <div class="pb-status">
           <span>◄ VAULT-TEC PIP-BOY 3000</span>
-          <span>SIGNAL ▓▓▓▓░ · APPALACHIA 2102</span>
+          <span>SIGNAL ▓▓▓▓░ · APPALACHIA 2103</span>
         </div>
       </div>
     </div>
@@ -2367,7 +2387,7 @@
 
   <!-- Static hero title (crawlable — real H1 lives in <header> below) -->
   <div class="ev-title-block">
-    <div class="ev-eyelet">Appalachia · Field Log · 2102</div>
+    <div class="ev-eyelet">Appalachia · Field Log · 2103</div>
     <div class="ev-heading">
       <span class="lo">Fallout76er's</span>
       <span class="hi">Wasteland Archive</span>
@@ -2422,7 +2442,7 @@
 <div id="cal-tear-overlay">
   <div class="cal-page" id="cal-page">
     <div class="cal-page-header" id="cal-page-month"></div>
-    <div class="cal-page-sub">2102 · FIELD LOG</div>
+    <div class="cal-page-sub" id="cal-page-sub">2103 · FIELD LOG</div>
     <div class="cal-page-stamp">Wasteland Archive</div>
   </div>
 </div>
@@ -4438,6 +4458,46 @@ const photos = [
   region: 'SKYLINE VALLEY',
   alt: 'Cinder-block fire pit at dusk filled with teddy bears and garden gnomes, with two more bears in a crate and a box nearby — SKYLINE VALLEY',
   desc: `I found this campfire while hunting Brains in Jars for old Doc Marcs. Which meant I was poking under every rock and peering into every cranny when I found Comrade Chubbs and his seven friends gathered around it. I didn't disturb this silly tête-à-tête so, if you're looking to knock out a teddy bear challenge, it's all yours. I've never understood the teddy bear hoarder ethos—even though there I was collecting brains... In jars...`
+},
+{
+  file: 'GoldenAxolotlCamp.webp',
+  title: 'New Camp, Newer Camp, Same Bad Decisions',
+  date: '01.02.2103',
+  tag: 'Camp',
+  threat: 'MEDIUM',
+  region: 'CRANBERRY BOG',
+  alt: 'A two-story wooden camp building at night in heavy rain with a glowing FALLOUT76ER.COM sign, an American flag, and a deer carcass hanging nearby — CRANBERRY BOG',
+  desc: `I was taking down the Christmas decorations at my Cranberry Bog camp, when I accidentally scrapped the main structure—something I have managed to do more than once. And as any good (or bad) crafter knows, that means it is time to rebuild the whole thing. So, I created a fishing hole there in Cranberry Bog to give fellow travelers a good shot at catching the Golden Axolotl. I managed to snag mine after an unnamed number of superb bait casts. The sign glows FALLOUT76ER.COM through the rain in a probably useless invite to wastelanders stopping by—they'll buy my 10-cap plans all day but not much else. The only downside is the proximity of Survey Camp Alpha, the Scorchbeast fissure, and the pile of scrap expense to repair the camp to pay for that location.`
+},
+{
+  file: 'GoldenAxolotl.webp',
+  title: 'Superb Bait and Golden Switch',
+  date: '01.02.2103',
+  tag: 'Item',
+  threat: 'NONE',
+  region: 'CRANBERRY BOG',
+  alt: 'A built-in wall aquarium tank showing a golden axolotl and a blue axolotl swimming among kelp in the rain — CRANBERRY BOG',
+  desc: `My new Cranberry Camp's got real amenities now — an Axolotl fish tank right on the porch to let visitors know it really is a Golden spawn point. I also stocked it with a Stone Axolotl which can also be caught at the new camp—hopefully one gene-burnt salamander doesn't eat the other. Figured something that had about a 15% catch rate like the Golden deserved a better retirement than being my dinner or Linda-Lee's for that matter. They just warily circle each other in there, unbothered by the camp-induced torrential rain outside the glass, probably live longer than I will. Plus, the setup totally tortures my Cypress cat!`
+},
+{
+  file: 'CampAllyMaul.webp',
+  title: 'The Mutated Full Monty',
+  date: '01.02.2103',
+  tag: 'NPC',
+  threat: 'VISUAL',
+  region: 'CRANBERRY BOG',
+  alt: 'A nude green super mutant ally standing in the rain at a carnival-themed camp area with balloons, a dome building, and a Mr. Handy-style robot — CRANBERRY BOG',
+  desc: `Maul decided laundry day means full nude, apparently, and wanders around the camp like his mutated Arnold body is not gag-inducing. Supermutants don't get self-conscious, I guess — he's just standing there in the radioactive downpour next to the bait barrel as if to say, "nothing new here", while Mr. Moore putters around him actually working for a living selling Vault space in Florida and the occasional rare plan. Maul's still good in a camp defense fight, so I didn't ask. He didn't offer an explanation. We've got an understanding.`
+},
+{
+  file: 'Pheasants.webp',
+  title: 'Fowl Play is Fair Play',
+  date: '01.02.2103',
+  tag: 'Encounter',
+  threat: 'NONE',
+  region: 'SKYLINE VALLEY',
+  alt: 'Two pheasants with blue and red heads hiding in tall grass at night near a large tree — SKYLINE VALLEY',
+  desc: `Out chasing the last Brain in a Jar of the day through Skyline Valley when I damn near stepped on these two — a pair of pheasants doing their best impression of "I can't see you, you can't see me", half-buried in grass. They didn't run. They didn't even look that concerned—despite the fact that everything in the Wasteland wants to kill you just for having the temerity to not be wildly mutated. Never seen them before, probably never will again—I heard they are good eating though...`
 }
 ];
 
@@ -4445,6 +4505,7 @@ let currentPhotoIndex = 0;
 let filteredPhotos = [...photos];
 let activeTag = 'all';
 let activeMonth = null; // will be set after month detection
+let activeYear = null;  // in-fiction year (e.g. 2102, 2103) paired with activeMonth — keeps a 2027 January tab separate from a 2026 one
 
 // ── Month Utilities ──────────────────────────────────────────────
 const MONTH_NAMES = ['January','February','March','April','May','June',
@@ -4456,10 +4517,19 @@ function parseMonth(dateStr) {
   return parseInt(parts[0], 10); // 1-based
 }
 
-function getAvailableMonths() {
-  const seen = new Set();
-  photos.forEach(p => seen.add(parseMonth(p.date)));
-  return [...seen].sort((a, b) => a - b);
+function parseYear(dateStr) {
+  // date format: MM.DD.YYYY (in-fiction year, e.g. 2102/2103)
+  const parts = dateStr.split('.');
+  return parseInt(parts[2], 10);
+}
+
+function getAvailableMonthYears() {
+  const seen = new Map(); // key `${year}-${month}` -> {month, year}
+  photos.forEach(p => {
+    const month = parseMonth(p.date), year = parseYear(p.date);
+    seen.set(`${year}-${month}`, { month, year });
+  });
+  return [...seen.values()].sort((a, b) => a.year - b.year || a.month - b.month);
 }
 
 // ── Dual Filter Logic ────────────────────────────────────────────
@@ -4468,7 +4538,8 @@ function applyFilters() {
   filteredPhotos = photos.filter(p => {
     if (p.bioOnly) return false;
     const tagMatch = activeTag === 'all' || p.tag === activeTag;
-    const monthMatch = activeMonth === null || parseMonth(p.date) === activeMonth;
+    const monthMatch = activeMonth === null ||
+      (parseMonth(p.date) === activeMonth && parseYear(p.date) === activeYear);
     const searchMatch = !query || [p.title, p.desc, p.region, p.tag].some(
       field => field && field.toLowerCase().includes(query)
     );
@@ -4486,7 +4557,7 @@ function applyFilters() {
 // take priority — see init() below.
 const ARCHIVE_PREFS_KEY = 'f76er-archive-prefs';
 function saveArchivePrefs() {
-  try { localStorage.setItem(ARCHIVE_PREFS_KEY, JSON.stringify({ tag: activeTag, month: activeMonth })); }
+  try { localStorage.setItem(ARCHIVE_PREFS_KEY, JSON.stringify({ tag: activeTag, month: activeMonth, year: activeYear })); }
   catch (e) { /* storage blocked: pref lasts this visit only */ }
 }
 function loadArchivePrefs() {
@@ -4502,7 +4573,8 @@ let suppressHistory = true;
 function stateUrl(st) {
   if (st.view === 'archive') {
     const monthPart = activeMonth ? MONTH_NAMES[activeMonth - 1].toLowerCase() : 'all';
-    return `#month=${monthPart}&tag=${activeTag}`;
+    const yearPart = activeYear ? `&year=${activeYear}` : '';
+    return `#month=${monthPart}${yearPart}&tag=${activeTag}`;
   }
   if (st.view === 'detail' && st.file) return '#photo=' + encodeURIComponent(st.file);
   if (st.view === 'diary')     return '#section=diary';
@@ -4813,12 +4885,14 @@ function filterCards(tag, btn) {
 }
 
 // ── Calendar Tear Animation ──────────────────────────────────────
-function playTearAnimation(monthName, callback) {
+function playTearAnimation(monthName, inFictionYear, callback) {
   const overlay = document.getElementById('cal-tear-overlay');
   const page    = document.getElementById('cal-page');
   const label   = document.getElementById('cal-page-month');
+  const sub     = document.getElementById('cal-page-sub');
 
   label.textContent = monthName.toUpperCase();
+  if (sub && inFictionYear) sub.textContent = inFictionYear + ' · FIELD LOG';
   page.classList.remove('tearing');
   overlay.style.display = 'block';
   overlay.style.opacity = '1';
@@ -5609,27 +5683,39 @@ const TAB_SVGS = {
 </svg>`
 };
 
-function buildMonthBar(availableMonths) {
+function buildMonthBar(availableMonthYears) {
   const bar = document.getElementById('month-bar');
   bar.innerHTML = '';
-  availableMonths.forEach(m => {
+  // Only stamp a year badge on the tabs once the archive actually spans more
+  // than one in-fiction year — otherwise every existing tab would sprout a
+  // redundant "'02" nobody asked for.
+  const showYearBadge = new Set(availableMonthYears.map(my => my.year)).size > 1;
+  availableMonthYears.forEach(({ month: m, year: y }) => {
     const monthName = MONTH_NAMES[m - 1].toLowerCase();
     const btn = document.createElement('button');
     btn.className = 'month-tab';
     btn.dataset.month = m;
-    btn.setAttribute('aria-label', MONTH_NAMES[m - 1]);
+    btn.dataset.year = y;
+    btn.setAttribute('aria-label', MONTH_NAMES[m - 1] + ' ' + y);
     btn.innerHTML = TAB_SVGS[monthName] || monthName;
-    btn.onclick = () => selectMonth(m, btn);
+    if (showYearBadge) {
+      const badge = document.createElement('span');
+      badge.className = 'month-tab-year';
+      badge.textContent = "'" + String(y).slice(-2);
+      btn.appendChild(badge);
+    }
+    btn.onclick = () => selectMonth(m, y, btn);
     bar.appendChild(btn);
   });
 }
 
 function redrawAllTabs() { /* handled by CSS classes */ }
 
-function selectMonth(monthNum, btn) {
-  if (activeMonth === monthNum) return; // already selected, no re-tear
+function selectMonth(monthNum, yearNum, btn) {
+  if (activeMonth === monthNum && activeYear === yearNum) return; // already selected, no re-tear
 
   const previousLabel = activeMonth ? MONTH_NAMES[activeMonth - 1] : null;
+  const previousYear = activeYear;
 
   // Update tab active state immediately
   document.querySelectorAll('.month-tab').forEach(b => b.classList.remove('active'));
@@ -5638,12 +5724,14 @@ function selectMonth(monthNum, btn) {
 
   // Play tear showing the OLD month being torn away, then switch
   if (previousLabel) {
-    playTearAnimation(previousLabel, () => {
+    playTearAnimation(previousLabel, previousYear, () => {
       activeMonth = monthNum;
+      activeYear = yearNum;
       applyFilters();
     });
   } else {
     activeMonth = monthNum;
+    activeYear = yearNum;
     applyFilters();
   }
 }
@@ -5851,20 +5939,32 @@ function showEntryScreen(skipBoot) {
 
 // ── Init ─────────────────────────────────────────────────────────
 (function init() {
-  const availableMonths = getAvailableMonths();
-  buildMonthBar(availableMonths);
+  const availableMonthYears = getAvailableMonthYears();
+  buildMonthBar(availableMonthYears);
 
   // Read URL hash for persisted state (deep links always win over saved prefs)
   const params = readHash();
   const savedPrefs = loadArchivePrefs();
 
-  // Resolve month from hash, else last saved month, else default to first available
-  let startMonth = availableMonths[0];
+  // Resolve month+year from hash, else last saved month+year, else default to the earliest available
+  let startMonth = availableMonthYears[0].month;
+  let startYear  = availableMonthYears[0].year;
   if (params.month && params.month !== 'all') {
     const idx = MONTH_NAMES.findIndex(n => n.toLowerCase() === params.month.toLowerCase());
-    if (idx !== -1 && availableMonths.includes(idx + 1)) startMonth = idx + 1;
-  } else if (!params.month && savedPrefs && savedPrefs.month && availableMonths.includes(savedPrefs.month)) {
+    if (idx !== -1) {
+      const wantMonth = idx + 1;
+      const wantYear = params.year ? parseInt(params.year, 10) : null;
+      // An exact year in the link wins; an older link with no year falls
+      // back to the most recent year that has this month.
+      const match = wantYear
+        ? availableMonthYears.find(my => my.month === wantMonth && my.year === wantYear)
+        : [...availableMonthYears].reverse().find(my => my.month === wantMonth);
+      if (match) { startMonth = match.month; startYear = match.year; }
+    }
+  } else if (!params.month && savedPrefs && savedPrefs.month &&
+             availableMonthYears.some(my => my.month === savedPrefs.month && my.year === savedPrefs.year)) {
     startMonth = savedPrefs.month;
+    startYear = savedPrefs.year;
   }
 
   // Resolve tag from hash, else last saved tag
@@ -5881,9 +5981,10 @@ function showEntryScreen(skipBoot) {
 
   // Set active month tab
   activeMonth = startMonth;
+  activeYear = startYear;
   const tabs = document.querySelectorAll('.month-tab');
   tabs.forEach(t => {
-    if (parseInt(t.dataset.month) === activeMonth) t.classList.add('active');
+    if (parseInt(t.dataset.month) === activeMonth && parseInt(t.dataset.year) === activeYear) t.classList.add('active');
   });
   redrawAllTabs();
 
